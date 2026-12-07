@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0-draft",
+  "calibrationNotice": "Default awal - perlu dikalibrasi bersama penilai ahli / instruktur Pilates bersertifikat.",
+  "indicators": {
+    "RB1": {
+      "indicatorId": "RB1",
+      "metricKey": "spinalFlexionInstability",
+      "metricLabelId": "Ketidakstabilan / akselerasi mendadak fleksi tulang belakang",
+      "unit": "rasio-deviasi",
+      "mildThreshold": 0.18,
+      "severeThreshold": 0.35,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "RB2": {
+      "indicatorId": "RB2",
+      "metricKey": "shoulderElevationDropRatio",
+      "metricLabelId": "Penurunan jarak telinga-bahu (bahu terangkat) vs baseline",
+      "unit": "rasio-torso",
+      "mildThreshold": 0.12,
+      "severeThreshold": 0.25,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "RB3": {
+      "indicatorId": "RB3",
+      "metricKey": "pelvicShiftNorm",
+      "metricLabelId": "Pergeseran / rotasi panggul terhadap baseline",
+      "unit": "rasio-torso",
+      "mildThreshold": 0.08,
+      "severeThreshold": 0.16,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "LS1": {
+      "indicatorId": "LS1",
+      "metricKey": "pelvicInstabilityCombined",
+      "metricLabelId": "Kemiringan & pergeseran panggul",
+      "unit": "derajat/rasio",
+      "mildThreshold": 6.0,
+      "severeThreshold": 12.0,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "LS2": {
+      "indicatorId": "LS2",
+      "metricKey": "legAsymmetryRatio",
+      "metricLabelId": "Ketidaksimetrisan lintasan/ROM tungkai kiri vs kanan",
+      "unit": "rasio-asimetri",
+      "mildThreshold": 0.12,
+      "severeThreshold": 0.24,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "LS3": {
+      "indicatorId": "LS3",
+      "metricKey": "lumbarCurveIncreaseDeg",
+      "metricLabelId": "Peningkatan sudut lengkung lumbar vs baseline",
+      "unit": "derajat",
+      "mildThreshold": 8.0,
+      "severeThreshold": 15.0,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "SW1": {
+      "indicatorId": "SW1",
+      "metricKey": "lumbarExtensionDominance",
+      "metricLabelId": "Dominasi ekstensi di lumbar vs torakal",
+      "unit": "rasio-ekstensi",
+      "mildThreshold": 0.2,
+      "severeThreshold": 0.38,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "SW2": {
+      "indicatorId": "SW2",
+      "metricKey": "shoulderElevationDropRatio",
+      "metricLabelId": "Bahu terangkat / ketidaksejajaran bahu vs baseline",
+      "unit": "rasio-torso",
+      "mildThreshold": 0.12,
+      "severeThreshold": 0.25,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    },
+    "SW3": {
+      "indicatorId": "SW3",
+      "metricKey": "trunkCompensationIndex",
+      "metricLabelId": "Kompensasi & ketidakstabilan batang tubuh",
+      "unit": "indeks",
+      "mildThreshold": 0.15,
+      "severeThreshold": 0.3,
+      "repeatPercentThreshold": 60,
+      "minDurationSec": 0.8,
+      "calibrationStatus": "default awal - perlu dikalibrasi dengan penilai ahli/instruktur"
+    }
+  }
+}

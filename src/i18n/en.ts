@@ -1,0 +1,97 @@
+import type { TranslationDict } from './id';
+
+export const enTranslations: TranslationDict = {
+  app: {
+    title: 'Pilates Cadillac Monitor',
+    subtitle: 'Group 9 • TB-47-02',
+    researchTitle:
+      'Movement Correction in Pilates Cadillac Exercises: Analysis of Postural Errors and Corrective Techniques',
+    privacyNotice:
+      'Privacy preserved: all video processing runs locally in your browser (client-side). No video or personal data is uploaded to any server.',
+    operationalDisclaimer:
+      'Disclaimer: Error severity categories are proposed operational classifications, not validated clinical cutoffs. Not intended for medical diagnosis or therapy.',
+  },
+  nav: {
+    dashboard: 'Dashboard',
+    participants: 'Participants',
+    sessions: 'Sessions & Recording',
+    analysis: 'Video Analysis',
+    scoring: 'Scoring Rubric',
+    corrections: 'Corrections',
+    statistics: 'Statistics',
+    live: 'Live Practice',
+    reports: 'Reports',
+    settings: 'Settings',
+    about: 'About / Methodology',
+  },
+  common: {
+    save: 'Save',
+    cancel: 'Cancel',
+    delete: 'Delete',
+    edit: 'Edit',
+    add: 'Add',
+    close: 'Close',
+    confirm: 'Confirm',
+    loading: 'Loading...',
+    noData: 'No data yet',
+    loadSeedData: 'Load Sample Data (~10 Participants)',
+    clearAllData: 'Clear All Data',
+    resetDefaults: 'Reset to Defaults',
+    darkMode: 'Dark Mode',
+    lightMode: 'Light Mode',
+    language: 'Language',
+    consentYes: 'Consented',
+    consentNo: 'No Consent',
+    yes: 'Yes',
+    no: 'No',
+  },
+  dashboard: {
+    title: 'Research Overview',
+    subtitle: 'Pre-test / post-test workflow for Pilates Cadillac movement correction evaluation',
+    totalParticipants: 'Total Participants',
+    totalSessions: 'PRE / POST Sessions',
+    scoredSessions: 'Rater-Scored Sessions',
+    interventionsCount: 'Correction Interventions',
+    procedureTitle: 'Research Procedure (8 Steps)',
+    medianDeltaTitle: 'Median Score Change (ΔS = S_pre − S_post)',
+    completenessAlertsTitle: 'Data Completeness Alerts',
+    allComplete: 'All consented participants have paired PRE & POST sessions across all three exercises.',
+    emptyTitle: 'No Research Data Yet',
+    emptyDescription:
+      'Add participants manually under Participants, or load synthetic sample data (~10 participants) to preview the dashboard and statistics.',
+  },
+  participants: {
+    title: 'Participant Management',
+    subtitle: 'Use anonymous codes (e.g., P01) to protect privacy. Do not store real names.',
+    addParticipant: 'Add Participant',
+    editParticipant: 'Edit Participant',
+    code: 'Participant Code',
+    experienceLevel: 'Experience Level',
+    experienceMonths: 'Experience (months)',
+    age: 'Age (optional)',
+    notes: 'Notes',
+    consentLabel: 'Participant has provided Informed Consent',
+    consentRequiredHint: 'Participants without consent cannot be recorded or assigned sessions.',
+    matrixTitle: 'Completeness Matrix (3 Exercises × PRE/POST)',
+    deleteConfirmTitle: 'Delete Participant Data?',
+    deleteConfirmBody:
+      'Deleting a participant permanently removes all associated sessions, videos, analysis results, rater scores, and interventions.',
+    levels: {
+      pemula: 'Beginner',
+      menengah: 'Intermediate',
+      mahir: 'Advanced',
+    },
+  },
+  settings: {
+    title: 'System Settings & Detection Thresholds',
+    subtitle:
+      'Configure pose estimation, repetition aggregation rules, error thresholds, and local data management.',
+    generalSection: 'General & Appearance',
+    poseSection: 'Pose Estimation & Smoothing',
+    thresholdsSection: 'Error Detection Thresholds (Configurable JSON)',
+    thresholdWarning:
+      'Default values are initial drafts and not clinically validated — calibrate with certified Pilates instructors.',
+    backupSection: 'Backup, Restore & Data Privacy',
+    savedSuccess: 'Settings saved to local storage.',
+  },
+};

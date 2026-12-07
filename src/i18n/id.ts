@@ -1,0 +1,97 @@
+export const idTranslations = {
+  app: {
+    title: 'Pilates Cadillac Monitor',
+    subtitle: 'Kelompok 9 • TB-47-02',
+    researchTitle:
+      'Movement Correction in Pilates Cadillac Exercises: Analysis of Postural Errors and Corrective Techniques',
+    privacyNotice:
+      'Privasi terjaga: seluruh pemrosesan video berjalan lokal di browser (client-side). Tidak ada video atau data pribadi yang dikirim ke server.',
+    operationalDisclaimer:
+      'Disclaimer: Kategori tingkat kesalahan adalah klasifikasi operasional yang diusulkan, bukan batas klinis tervalidasi. Aplikasi ini bukan alat diagnosis atau terapi medis.',
+  },
+  nav: {
+    dashboard: 'Dashboard',
+    participants: 'Peserta',
+    sessions: 'Sesi & Rekaman',
+    analysis: 'Analisis Video',
+    scoring: 'Penilaian',
+    corrections: 'Koreksi',
+    statistics: 'Statistik',
+    live: 'Latihan Langsung',
+    reports: 'Laporan',
+    settings: 'Pengaturan',
+    about: 'Tentang / Metodologi',
+  },
+  common: {
+    save: 'Simpan',
+    cancel: 'Batal',
+    delete: 'Hapus',
+    edit: 'Ubah',
+    add: 'Tambah',
+    close: 'Tutup',
+    confirm: 'Konfirmasi',
+    loading: 'Memuat data...',
+    noData: 'Belum ada data',
+    loadSeedData: 'Muat Data Contoh (~10 Peserta)',
+    clearAllData: 'Hapus Semua Data',
+    resetDefaults: 'Kembalikan Default',
+    darkMode: 'Mode Gelap',
+    lightMode: 'Mode Terang',
+    language: 'Bahasa',
+    consentYes: 'Disetujui',
+    consentNo: 'Belum Disetujui',
+    yes: 'Ya',
+    no: 'Tidak',
+  },
+  dashboard: {
+    title: 'Ringkasan Penelitian',
+    subtitle: 'Alur pre-test / post-test evaluasi koreksi gerakan Pilates Cadillac',
+    totalParticipants: 'Total Peserta',
+    totalSessions: 'Total Sesi PRE / POST',
+    scoredSessions: 'Sesi Dinilai Penilai',
+    interventionsCount: 'Intervensi Koreksi',
+    procedureTitle: 'Prosedur Penelitian (8 Langkah)',
+    medianDeltaTitle: 'Median Perubahan Skor (ΔS = S_pre − S_post)',
+    completenessAlertsTitle: 'Peringatan Kelengkapan Data',
+    allComplete: 'Seluruh peserta ber-consent telah melengkapi pasangan PRE & POST untuk ketiga gerakan.',
+    emptyTitle: 'Belum Ada Data Penelitian',
+    emptyDescription:
+      'Tambahkan peserta baru secara manual di menu Peserta, atau muat data contoh sintetis (~10 peserta) untuk langsung mendemokan dashboard dan analisis.',
+  },
+  participants: {
+    title: 'Manajemen Peserta',
+    subtitle: 'Gunakan kode anonim (mis. P01) untuk menjaga privasi peserta. Jangan simpan nama asli.',
+    addParticipant: 'Tambah Peserta',
+    editParticipant: 'Ubah Data Peserta',
+    code: 'Kode Peserta',
+    experienceLevel: 'Tingkat Pengalaman',
+    experienceMonths: 'Lama Latihan (bulan)',
+    age: 'Usia (opsional)',
+    notes: 'Catatan',
+    consentLabel: 'Peserta telah menandatangani/menyetujui Informed Consent',
+    consentRequiredHint: 'Peserta tanpa persetujuan (consent) tidak dapat direkam atau dibuatkan sesi.',
+    matrixTitle: 'Matriks Kelengkapan 3 Gerakan × PRE/POST',
+    deleteConfirmTitle: 'Hapus Data Peserta?',
+    deleteConfirmBody:
+      'Menghapus peserta akan menghapus permanen seluruh sesi, video, analisis, skor penilai, dan riwayat intervensi milik peserta tersebut.',
+    levels: {
+      pemula: 'Pemula',
+      menengah: 'Menengah',
+      mahir: 'Mahir',
+    },
+  },
+  settings: {
+    title: 'Pengaturan Sistem & Ambang Deteksi',
+    subtitle:
+      'Atur parameter analisis pose, aturan agregasi skor repetisi, ambang deteksi kesalahan, dan manajemen data lokal.',
+    generalSection: 'Umum & Tampilan',
+    poseSection: 'Mesin Pose Estimation & Smoothing',
+    thresholdsSection: 'Ambang Deteksi Kesalahan (JSON Terkonfigurasi)',
+    thresholdWarning:
+      'Nilai ambang di bawah adalah default awal dan belum divalidasi secara klinis — perlu dikalibrasi bersama instruktur Pilates bersertifikat.',
+    backupSection: 'Backup, Restore & Privasi Data',
+    savedSuccess: 'Pengaturan berhasil disimpan ke penyimpanan lokal.',
+  },
+};
+
+export type TranslationDict = typeof idTranslations;
